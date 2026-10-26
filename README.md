@@ -36,6 +36,8 @@ The form posts JSON to the official Web3Forms endpoint from the browser; no back
 
 ```sh
 npm run lint
+npx tsc -b --pretty false
+npm run test --if-present
 npm run build
 ```
 
@@ -43,16 +45,17 @@ npm run build
 
 ## GitHub Pages deployment
 
-1. Push this project to a GitHub repository and ensure the production branch is named `main`.
+The production site URL is `https://nokukhanyasidu.github.io/bds-website/`. Vite builds with the `/bds-website/` base path, and the app uses `HashRouter` so page links and browser refreshes work on GitHub Pages.
+
+1. Push this project to the `main` branch of the `bds-website` repository.
 2. In **Settings → Pages**, set the source to **GitHub Actions**.
 3. Add a GitHub Actions repository variable named `VITE_WEB3FORMS_ACCESS_KEY` containing your Web3Forms access key.
 4. Push to `main` or manually run the **Deploy to GitHub Pages** workflow.
-5. In **Settings → Pages → Custom domain**, set `berghdigitalsolutions.co.za`. The `public/CNAME` file is included in each deployment.
-6. Configure the domain’s DNS records with your DNS provider and enable HTTPS in GitHub Pages once available.
+5. After the workflow succeeds, open the Pages URL above and verify the site.
 
-DNS changes are intentionally not performed by this project. The workflow does not configure DNS or change domain registrar settings.
+No custom domain or DNS configuration is used. The workflow does not change repository settings, DNS, or email configuration.
 
-Vite is configured with the root base path for the custom domain, and client-side routing uses `HashRouter` to avoid refresh-time 404s on GitHub Pages.
+The deployment workflow runs lint, TypeScript checks, any configured npm test script, and the production build before deploying. This project currently has no test script, so the optional test step is a no-op.
 
 ## Project content
 

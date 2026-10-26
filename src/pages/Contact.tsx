@@ -2,7 +2,7 @@ import { useRef, useState, type FormEvent } from 'react'
 import { ArrowUpRight, CheckCircle2, LoaderCircle, Mail, MapPin } from 'lucide-react'
 import { motion } from 'framer-motion'
 import CTA from '../components/CTA'
-import { serviceOptions } from '../data'
+import { budgetOptions, serviceOptions } from '../data'
 
 type SubmissionState = 'idle' | 'loading' | 'success' | 'error'
 
@@ -62,21 +62,21 @@ export default function Contact() {
     <>
       <section className="page-hero page-hero--contact">
         <div className="hero-grid" aria-hidden="true" />
-        <div className="container page-hero-content"><span className="eyebrow"><span className="eyebrow-dot" />LET’S TALK</span><h1>Tell us what<br />you’re <span>thinking.</span></h1><p>A new idea, a tricky challenge, or just a question. We’d love to hear from you.</p></div>
+        <div className="container page-hero-content"><span className="eyebrow"><span className="eyebrow-dot" />LET’S TALK</span><h1 className="type-hero-heading">Tell us what<br />you’re <span>thinking.</span></h1><p className="type-body">A new idea, a tricky challenge, or just a question. We’d love to hear from you.</p></div>
       </section>
       <section className="contact-section section-pad">
         <div className="container contact-layout">
           <motion.aside className="contact-aside" initial={{ opacity: 0, x: -16 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }}>
             <span className="eyebrow"><span className="eyebrow-dot" />START A CONVERSATION</span>
-            <h2>Good things begin with <span>hello.</span></h2>
-            <p>Share a little about what you have in mind. We’ll get back to you to talk through the next step.</p>
+            <h2 className="type-section-heading">Good things begin with <span>hello.</span></h2>
+            <p className="type-body">Share a little about what you have in mind. We’ll get back to you to talk through the next step.</p>
             <div className="contact-details">
               <a href="mailto:hello@berghdigitalsolutions.co.za"><span><Mail size={18} /></span><div><small>EMAIL</small>hello@berghdigitalsolutions.co.za</div><ArrowUpRight size={16} /></a>
               <div><span><MapPin size={18} /></span><div><small>BASED IN</small>South Africa · Working everywhere</div></div>
             </div>
             <p className="contact-aside-note">No pressure. No jargon. Just a thoughtful first conversation.</p>
           </motion.aside>
-          <motion.form className="contact-form" onSubmit={handleSubmit} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}>
+          <motion.form className="contact-form card-featured" onSubmit={handleSubmit} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}>
             <div className="form-heading"><span>YOUR PROJECT</span><span>ALL FIELDS MARKED * ARE REQUIRED</span></div>
             <input type="checkbox" name="botcheck" tabIndex={-1} aria-hidden="true" autoComplete="off" className="honeypot" />
             <div className="form-grid">
@@ -84,8 +84,8 @@ export default function Contact() {
               <label className="form-field"><span>Email address <b>*</b></span><input name="email" type="email" placeholder="you@company.com" autoComplete="email" required maxLength={254} /></label>
               <label className="form-field"><span>Phone</span><input name="phone" type="tel" placeholder="+27 00 000 0000" autoComplete="tel" maxLength={40} /></label>
               <label className="form-field"><span>Company</span><input name="company" type="text" placeholder="Your business" autoComplete="organization" maxLength={160} /></label>
-              <label className="form-field"><span>Service required <b>*</b></span><select name="service" defaultValue="" required><option value="" disabled>Select a service</option>{serviceOptions.map((option) => <option key={option}>{option}</option>)}<option>Something else</option></select></label>
-              <label className="form-field"><span>Estimated budget <b>*</b></span><select name="budget" defaultValue="" required><option value="" disabled>Select a range</option><option>Under R10,000</option><option>R10,000 – R25,000</option><option>R25,000 – R50,000</option><option>R50,000 – R100,000</option><option>R100,000+</option><option>Not sure yet</option></select></label>
+              <label className="form-field"><span>Service required <b>*</b></span><select name="service" defaultValue="" required><option value="" disabled>Select a service</option>{serviceOptions.map((option) => <option key={option} value={option}>{option}</option>)}</select></label>
+              <label className="form-field"><span>Estimated budget <b>*</b></span><select name="budget" defaultValue="" required><option value="" disabled>Select a range</option>{budgetOptions.map((option) => <option key={option} value={option}>{option}</option>)}</select></label>
               <label className="form-field form-field--full"><span>Tell us about your project <b>*</b></span><textarea name="project" placeholder="What are you looking to create or improve?" rows={5} required minLength={10} maxLength={4000} /></label>
             </div>
             <p className="form-privacy">By submitting, you agree that we may use these details to respond to your enquiry.</p>

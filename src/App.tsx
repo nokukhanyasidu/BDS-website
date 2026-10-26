@@ -42,6 +42,13 @@ export default function App() {
     ogTitle?.setAttribute('content', metadata.title)
     const ogDescription = document.querySelector<HTMLMetaElement>('meta[property="og:description"]')
     ogDescription?.setAttribute('content', metadata.description)
+    const pageUrl = new URL(import.meta.env.BASE_URL, window.location.origin)
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    canonical?.setAttribute('href', pageUrl.href)
+    const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]')
+    const routeUrl = new URL(pageUrl)
+    if (location.pathname !== '/') routeUrl.hash = location.pathname
+    ogUrl?.setAttribute('content', routeUrl.href)
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [location.pathname])
 

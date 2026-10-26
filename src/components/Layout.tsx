@@ -22,7 +22,7 @@ export default function Layout() {
           <Brand onClick={closeMenu} />
           <nav className={`main-nav${menuOpen ? ' main-nav--open' : ''}`} aria-label="Main navigation">
             {navigation.map((item) => (
-              <NavLink key={item.to} to={item.to} onClick={closeMenu} className={({ isActive }) => isActive ? 'nav-link nav-link--active' : 'nav-link'}>
+              <NavLink key={item.to} to={item.to} onClick={closeMenu} className={({ isActive }) => isActive ? 'nav-link nav-link--active type-navigation' : 'nav-link type-navigation'}>
                 {item.label}
               </NavLink>
             ))}

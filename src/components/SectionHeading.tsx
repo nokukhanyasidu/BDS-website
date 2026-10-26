@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react'
 import { motion } from 'framer-motion'
 
 type Props = {
   eyebrow: string
-  title: string
+  title: ReactNode
   description?: string
   centered?: boolean
 }
@@ -17,8 +18,8 @@ export default function SectionHeading({ eyebrow, title, description, centered =
       transition={{ duration: 0.55 }}
     >
       <span className="eyebrow"><span className="eyebrow-dot" />{eyebrow}</span>
-      <h2>{title}</h2>
-      {description && <p>{description}</p>}
+      <h2 className="type-section-heading">{title}</h2>
+      {description && <p className="type-body">{description}</p>}
     </motion.div>
   )
 }

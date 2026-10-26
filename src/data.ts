@@ -98,4 +98,23 @@ export const processSteps = [
   { number: '04', title: 'Launch & support', detail: 'We launch with care, then help you make the most of your new digital home.' },
 ]
 
-export const serviceOptions = services.map((service) => service.title)
+export const serviceOptions = [
+  'Website Development',
+  'E-commerce Development',
+  'Custom Digital Solutions',
+  'Website Optimisation',
+  'Other',
+] as const
+
+export type ServiceOption = (typeof serviceOptions)[number]
+
+export const budgetOptions = [
+  'R2,500 – R5,000',
+  'R5,001 – R10,000',
+  'R10,001 – R20,000',
+  'R20,001 – R50,000',
+  'R50,000+',
+  'Not Sure Yet',
+] as const
+
+export type BudgetOption = (typeof budgetOptions)[number]
