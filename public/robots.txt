@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nokukhanyasidu.github.io/bds-website/sitemap.xml
+Sitemap: https://nokukhanyasidu.github.io/BDS-website/sitemap.xml

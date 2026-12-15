@@ -45,9 +45,9 @@ npm run build
 
 ## GitHub Pages deployment
 
-The production site URL is `https://nokukhanyasidu.github.io/bds-website/`. Vite builds with the `/bds-website/` base path, and the app uses `HashRouter` so page links and browser refreshes work on GitHub Pages.
+The production site URL is `https://nokukhanyasidu.github.io/BDS-website/`. Vite builds with the `/BDS-website/` base path, and the app uses `HashRouter` so page links and browser refreshes work on GitHub Pages.
 
-1. Push this project to the `main` branch of the `bds-website` repository.
+1. Push this project to the `main` branch of the `BDS-website` repository.
 2. In **Settings → Pages**, set the source to **GitHub Actions**.
 3. Add a GitHub Actions repository variable named `VITE_WEB3FORMS_ACCESS_KEY` containing your Web3Forms access key.
 4. Push to `main` or manually run the **Deploy to GitHub Pages** workflow.
