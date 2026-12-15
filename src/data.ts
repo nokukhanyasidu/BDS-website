@@ -5,7 +5,6 @@ import {
   Lightbulb,
   ShoppingBag,
   Sparkles,
-  Zap,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -18,34 +17,28 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: 'Web development',
-    description: 'Fast, responsive websites engineered around your goals, your customers and the way your business actually works.',
+    title: 'Web development & e-commerce',
+    description: 'Professional business websites and online stores, built to work smoothly across desktop, tablet and mobile.',
     icon: Code2,
     number: '01',
   },
   {
-    title: 'E-commerce',
-    description: 'Thoughtful online stores that make discovering, trusting and buying from your brand feel effortless.',
+    title: 'Marketplace management',
+    description: 'Practical Amazon.co.za and Takealot support, from stronger product listings to advertising and catalogue assistance.',
     icon: ShoppingBag,
     number: '02',
   },
   {
-    title: 'UI/UX design',
-    description: 'Clear, considered digital experiences that turn complexity into a natural next step for your users.',
-    icon: Layers3,
+    title: 'Digital solutions & automation',
+    description: 'Custom applications, integrations and automated workflows shaped around the way your business operates.',
+    icon: Lightbulb,
     number: '03',
   },
   {
-    title: 'Custom digital solutions',
-    description: 'Bespoke tools and integrations designed for the real-world challenges behind your business.',
-    icon: Lightbulb,
+    title: 'Hosting & maintenance',
+    description: 'Ongoing hosting, updates, security and technical support to help keep your digital presence dependable.',
+    icon: Layers3,
     number: '04',
-  },
-  {
-    title: 'Website optimisation',
-    description: 'Sharper performance, accessibility and search foundations for a better experience at every touchpoint.',
-    icon: Zap,
-    number: '05',
   },
 ]
 
@@ -61,11 +54,11 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: 'Bontle Luxe',
-    category: 'Project showcase',
-    summary: 'Approved project overview to be added before publication.',
-    image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Illustrative fashion image used as a visual placeholder, not a project screenshot',
-    accent: 'project-image--rose',
+    category: 'E-commerce · Fragrance & skincare',
+    summary: 'An online storefront featuring Bontle Luxe perfumes, home fragrance and skincare.',
+    image: `${import.meta.env.BASE_URL}bontle-luxe-storefront.png`,
+    imageAlt: 'Screenshot of the Bontle Luxe storefront homepage, featuring perfume bottles and fragrance, home fragrance and skincare collections',
+    accent: 'project-image--bontle',
   },
   {
     name: 'Nox Emporium',
@@ -76,19 +69,19 @@ export const projects: Project[] = [
     accent: 'project-image--gold',
   },
   {
-    name: 'Randsflow',
-    category: 'Project showcase',
-    summary: 'Approved project overview to be added before publication.',
+    name: 'Rands Flow',
+    category: 'Budgeting tool',
+    summary: 'A budgeting tool designed to help users organize their finances.',
     image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
-    imageAlt: 'Illustrative finance image used as a visual placeholder, not a project screenshot',
+    imageAlt: 'Finance image used as a visual placeholder until a Rands Flow screenshot is available',
     accent: 'project-image--blue',
   },
 ]
 
 export const benefits = [
-  { title: 'Built around your business', detail: 'No off-the-shelf thinking. Every decision starts with your goals and your people.', icon: Sparkles },
-  { title: 'A clear, collaborative process', detail: 'You stay in the loop from first conversation through launch and beyond.', icon: ArrowUpRight },
-  { title: 'Designed to grow with you', detail: 'A considered technical foundation that’s ready for what comes next.', icon: Code2 },
+  { title: 'Practical support for small businesses', detail: 'Professional digital help shaped for the needs and realities of growing businesses.', icon: Sparkles },
+  { title: 'One partner beyond launch', detail: 'From the first build to hosting, maintenance and marketplace support as your needs change.', icon: ArrowUpRight },
+  { title: 'Technology that fits the problem', detail: 'Thoughtful websites, integrations and automation that help your business move forward.', icon: Code2 },
 ]
 
 export const processSteps = [
@@ -101,8 +94,10 @@ export const processSteps = [
 export const serviceOptions = [
   'Website Development',
   'E-commerce Development',
-  'Custom Digital Solutions',
-  'Website Optimisation',
+  'Marketplace Management (Amazon / Takealot)',
+  'Custom Digital Solutions & Automation',
+  'Website Hosting & Maintenance',
+  'Website Optimisation / Responsive Design',
   'Other',
 ] as const
 

@@ -9,12 +9,12 @@ import Services from './pages/Services'
 
 const pageMetadata: Record<string, { title: string; description: string }> = {
   '/': {
-    title: 'Bergh Digital Solutions — Digital, made deliberate.',
-    description: 'Thoughtful websites, e-commerce experiences and custom digital products for ambitious South African businesses.',
+    title: 'Bergh Digital Solutions — Building digital experiences. Driving online growth.',
+    description: 'Websites, e-commerce, Amazon and Takealot marketplace assistance, custom digital solutions, hosting and maintenance for South African small businesses.',
   },
   '/services': {
     title: 'Digital Services | Bergh Digital Solutions',
-    description: 'Explore web development, e-commerce, UI/UX design, custom digital solutions and website optimisation from BDS.',
+    description: 'Explore website development, e-commerce, Amazon and Takealot marketplace management, digital automation, hosting and maintenance from BDS.',
   },
   '/portfolio': {
     title: 'Selected Work | Bergh Digital Solutions',

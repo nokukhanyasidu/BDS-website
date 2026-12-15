@@ -10,7 +10,7 @@ export default function Portfolio() {
     <>
       <section className="page-hero page-hero--short">
         <div className="hero-grid" aria-hidden="true" />
-        <div className="container page-hero-content"><span className="eyebrow"><span className="eyebrow-dot" />SELECTED WORK</span><h1 className="type-hero-heading">Different businesses.<br /><span>One thoughtful approach.</span></h1><p className="type-body">Digital experiences shaped around the people and businesses they’re made for.</p></div>
+        <div className="container page-hero-content"><h1 className="type-hero-heading">Different businesses.<br /><span>One thoughtful approach.</span></h1><p className="type-body">Digital experiences shaped around the people and businesses they’re made for.</p></div>
       </section>
       <section className="portfolio-section section-pad">
         <div className="container"><SectionHeading eyebrow="A FEW GOOD PROJECTS" title="Made with purpose." description="A selection of projects across commerce, retail and digital products." />

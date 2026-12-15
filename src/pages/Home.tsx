@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Check } from 'lucide-react'
+import { ArrowRight, Check } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import CTA from '../components/CTA'
@@ -11,38 +11,25 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero-grid" aria-hidden="true" />
-        <div className="hero-orb hero-orb--one" aria-hidden="true" />
-        <div className="hero-orb hero-orb--two" aria-hidden="true" />
         <div className="hero-content container">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="eyebrow hero-eyebrow"><span className="eyebrow-dot" />INDEPENDENT DIGITAL STUDIO · SOUTH AFRICA</span>
-            <h1 className="type-hero-heading">Digital, made<br /><span>deliberate.</span></h1>
-            <p className="hero-intro type-body">We build thoughtful digital experiences that help ambitious businesses move forward with confidence.</p>
+            <h1 className="type-hero-heading">Build online.<br /><span>Grow with purpose.</span></h1>
+            <p className="hero-intro type-body">We help small businesses build a stronger online presence with professional websites, online stores, marketplace support and ongoing technical care.</p>
             <div className="hero-actions">
-              <Link to="/contact" className="button button--primary">Start a conversation <ArrowUpRight size={17} /></Link>
+              <Link to="/contact" className="button button--primary">Start a conversation</Link>
               <Link to="/portfolio" className="text-link">Explore our work <ArrowRight size={16} /></Link>
             </div>
           </motion.div>
-          <motion.div className="hero-art" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.85, delay: 0.15 }}>
-            <div className="hero-art-glow" />
-            <div className="orbit orbit--outer" /><div className="orbit orbit--inner" />
-            <div className="art-core"><span className="art-monogram">B</span><span className="art-core-label">DIGITAL<br />WITH INTENT</span></div>
-            <span className="orbit-chip orbit-chip--one">DESIGN</span>
-            <span className="orbit-chip orbit-chip--two">DEVELOP</span>
-            <span className="orbit-chip orbit-chip--three">GROW</span>
-            <span className="art-spark art-spark--one">✳</span><span className="art-spark art-spark--two">✳</span>
-          </motion.div>
         </div>
-        <a className="hero-scroll" href="#intro"><span>SCROLL TO EXPLORE</span><ArrowDown size={14} /></a>
         <div className="hero-bottom container"><span>STRATEGY <i>·</i> DESIGN <i>·</i> TECHNOLOGY</span></div>
       </section>
 
       <section className="intro-section section-pad" id="intro">
         <div className="container intro-layout">
-          <span className="eyebrow"><span className="eyebrow-dot" />A BETTER KIND OF DIGITAL</span>
+          <span className="eyebrow"><span className="eyebrow-dot" />A PRACTICAL DIGITAL PARTNER</span>
           <div className="intro-copy">
-            <h2 className="type-section-heading">Good digital doesn’t just look different. <span>It moves your business forward.</span></h2>
-            <p className="type-body">We bring clarity to the complicated, turning your ideas into purposeful websites and digital products. Every detail has a reason. Every experience is built around the people using it.</p>
+            <h2 className="type-section-heading">Build a clearer online presence. <span>Then keep it growing.</span></h2>
+            <p className="type-body">Bergh Digital Solutions is a practical technology partner for small businesses: building the digital foundations, supporting day-to-day operations and helping you reach customers across online channels.</p>
             <Link to="/about" className="text-link">Get to know BDS <ArrowRight size={16} /></Link>
           </div>
          </div>
@@ -50,7 +37,7 @@ export default function Home() {
 
       <section className="services-section section-pad">
         <div className="container">
-          <SectionHeading eyebrow="WHAT WE DO" title={<>Digital that does<br />the work.</>} description="From first impression to everyday operation, we help your business show up at its best." />
+          <SectionHeading eyebrow="WHAT WE DO" title={<>Build it. Manage it.<br />Grow online.</>} description="One partner for your website, marketplace presence, custom tools and ongoing technical support." />
           <div className="services-grid">
             {services.slice(0, 4).map(({ title, description, icon: Icon, number }, index) => (
               <motion.article className="service-card card-standard" key={title} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.08 }}>
@@ -67,7 +54,7 @@ export default function Home() {
       <section className="benefits-section section-pad">
         <div className="container benefits-layout">
           <div className="benefits-intro">
-            <SectionHeading eyebrow="WHY BERGH" title={<>Good work.<br />Good people.<br /><span>No guesswork.</span></>} description="The best outcomes come from getting the fundamentals right and working together, not adding complexity for its own sake." />
+            <SectionHeading eyebrow="WHY BERGH" title={<>Digital support<br />that keeps up.</>} description="Straightforward expertise for the decisions behind your digital presence, from the first build to the work that follows." />
             <Link to="/about" className="text-link">Our approach <ArrowRight size={16} /></Link>
           </div>
           <div className="benefit-list">
@@ -101,12 +88,12 @@ export default function Home() {
 
       <section className="pricing-section section-pad">
         <div className="container pricing-layout">
-          <SectionHeading eyebrow="A CLEAR STARTING POINT" title={<>Thoughtful work.<br />Transparent scope.</>} description="Every business and project is different. We shape the right solution around your goals, then provide a clear proposal before work begins." />
+          <SectionHeading eyebrow="SUPPORT AFTER LAUNCH" title={<>Build a strong start.<br />Keep it running.</>} description="Choose the right project scope, with ongoing hosting and maintenance options available as your business grows." />
           <div className="pricing-card card-featured">
-            <span className="pricing-tag">NO SURPRISES</span><h3 className="type-pricing-card">Built around your brief.</h3>
-            <p className="type-body">Whether you’re starting fresh or improving what you have, we’ll help you understand the right next step and what it will take.</p>
-            <ul><li><Check size={16} />A discovery conversation</li><li><Check size={16} />A tailored project scope</li><li><Check size={16} />Clear, upfront pricing</li></ul>
-            <Link to="/contact" className="button button--primary">Request a proposal <ArrowUpRight size={17} /></Link>
+            <span className="pricing-tag">ONGOING SUPPORT</span><h3 className="type-pricing-card">Stay supported after launch.</h3>
+            <p className="type-body">Keep your website cared for with hosting, maintenance, updates and practical technical support.</p>
+            <ul><li><Check size={16} />Website hosting options</li><li><Check size={16} />Maintenance and updates</li><li><Check size={16} />A clear scope before work begins</li></ul>
+            <Link to="/contact" className="button button--primary">Discuss your support needs</Link>
           </div>
         </div>
       </section>

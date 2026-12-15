@@ -5,18 +5,18 @@ import CTA from '../components/CTA'
 import SectionHeading from '../components/SectionHeading'
 import { services } from '../data'
 
-const capabilities = ['Discovery & digital strategy', 'Responsive front-end development', 'E-commerce experiences', 'Content management systems', 'Accessibility-conscious design', 'Performance & SEO foundations', 'Third-party integrations', 'Ongoing improvements']
+const capabilities = ['Responsive business websites', 'Online stores & checkout', 'Amazon.co.za listing support', 'Takealot seller assistance', 'Marketplace advertising help', 'Custom apps & workflow automation', 'Hosting, updates & security', 'Ongoing technical support']
 
 export default function Services() {
   return (
     <>
       <section className="page-hero">
         <div className="hero-grid" aria-hidden="true" />
-        <div className="container page-hero-content"><span className="eyebrow"><span className="eyebrow-dot" />OUR SERVICES</span><h1 className="type-hero-heading">One good idea<br />can <span>change everything.</span></h1><p className="type-body">Practical digital expertise, considered from the first conversation to the final detail.</p></div>
+        <div className="container page-hero-content"><h1 className="type-hero-heading">Digital foundations.<br /><span>Room to grow.</span></h1><p className="type-body">Practical websites, marketplace support, custom tools and ongoing care for small businesses.</p></div>
       </section>
       <section className="service-detail-section section-pad">
         <div className="container">
-          <SectionHeading eyebrow="WHAT WE BRING" title={<>The right expertise<br />for your next step.</>} description="Choose a service or combine capabilities into a solution that fits your business." />
+          <SectionHeading eyebrow="FOUR PRACTICAL SERVICE PILLARS" title={<>The right support<br />for your next step.</>} description="Build your online presence, reach more customers and keep the technology behind your business working." />
           <div className="service-detail-list">{services.map(({ title, description, icon: Icon, number }, index) => (
             <motion.article className="service-detail card-standard" key={title} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.07 }}>
               <span className="service-detail-number">{number}</span><div className="service-detail-icon"><Icon size={24} /></div><div className="service-detail-copy"><h3 className="type-subheading">{title}</h3><p className="type-body">{description}</p></div><Link to="/contact" aria-label={`Enquire about ${title}`} className="service-detail-link"><ArrowUpRight size={19} /></Link>
@@ -26,11 +26,11 @@ export default function Services() {
       </section>
       <section className="capabilities-section section-pad">
         <div className="container capabilities-layout">
-          <SectionHeading eyebrow="CAPABILITIES" title={<>Thought through.<br />Built to work.</>} description="A flexible toolkit to make your digital presence more useful, more reliable and ready to grow." />
+          <SectionHeading eyebrow="CAPABILITIES" title={<>Built to work.<br />Ready to grow.</>} description="The practical details behind a more useful, reliable and connected digital business." />
           <div className="capability-grid">{capabilities.map((capability) => <div className="capability-item" key={capability}><Check size={16} />{capability}</div>)}</div>
         </div>
       </section>
-      <section className="services-note container"><div><span className="eyebrow"><span className="eyebrow-dot" />NOT SURE WHERE TO START?</span><h2 className="type-section-heading">That’s what the first conversation is for.</h2><p className="type-body">Tell us what you’re working towards. We’ll help you find a clear, practical way forward.</p></div><Link to="/contact" className="button button--primary type-button">Talk through your project <ArrowUpRight size={17} /></Link></section>
+      <section className="services-note container"><div><span className="eyebrow"><span className="eyebrow-dot" />NOT SURE WHERE TO START?</span><h2 className="type-section-heading">Let’s find the practical next step.</h2><p className="type-body">Tell us where your business is going and we’ll help shape a clear way forward.</p></div><Link to="/contact" className="button button--primary type-button">Talk through your project</Link></section>
       <div className="container"><CTA /></div>
     </>
   )

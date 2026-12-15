@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-main container">
         <div className="footer-brand">
           <Brand />
-          <p>Digital, made deliberate.<br />Built for what’s next.</p>
+          <p>Building digital experiences.<br />Driving online growth.</p>
         </div>
         <div className="footer-column">
           <span className="footer-label">EXPLORE</span>
@@ -22,7 +22,7 @@ export default function Footer() {
       </div>
       <div className="footer-bottom container">
         <span>© {new Date().getFullYear()} Bergh Digital Solutions</span>
-        <span>Thoughtfully made in South Africa <span className="footer-spark">✳</span></span>
+        <span>Digital growth partner · South Africa <span className="footer-spark">✳</span></span>
       </div>
     </footer>
   )

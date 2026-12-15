@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react'
 import { motion } from 'framer-motion'
 import type { Project } from '../data'
 
@@ -13,8 +12,6 @@ export default function ProjectCard({ project, index }: { project: Project; inde
     >
       <div className={`project-image card-standard ${project.accent}`}>
         <img src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" width="1200" height="850" />
-        <span className="project-index">{String(index + 1).padStart(2, '0')}</span>
-        <span className="project-image-arrow" aria-hidden="true"><ArrowUpRight size={20} /></span>
       </div>
       <div className="project-meta">
         <div><p className="project-category">{project.category}</p><h3 className="type-subheading">{project.name}</h3></div>

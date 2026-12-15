@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
-import { ArrowUpRight, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import Brand from './Brand'
 import Footer from './Footer'
 
@@ -26,7 +26,7 @@ export default function Layout() {
                 {item.label}
               </NavLink>
             ))}
-            <Link to="/contact" onClick={closeMenu} className="button button--nav">Let’s talk <ArrowUpRight size={15} /></Link>
+            <Link to="/contact" onClick={closeMenu} className="button button--nav">Let’s talk</Link>
           </nav>
           <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
             {menuOpen ? <X size={22} /> : <Menu size={22} />}

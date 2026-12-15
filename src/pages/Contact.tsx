@@ -62,7 +62,7 @@ export default function Contact() {
     <>
       <section className="page-hero page-hero--contact">
         <div className="hero-grid" aria-hidden="true" />
-        <div className="container page-hero-content"><span className="eyebrow"><span className="eyebrow-dot" />LET’S TALK</span><h1 className="type-hero-heading">Tell us what<br />you’re <span>thinking.</span></h1><p className="type-body">A new idea, a tricky challenge, or just a question. We’d love to hear from you.</p></div>
+        <div className="container page-hero-content"><h1 className="type-hero-heading">Tell us what<br />you’re <span>thinking.</span></h1><p className="type-body">A new idea, a tricky challenge, or just a question. We’d love to hear from you.</p></div>
       </section>
       <section className="contact-section section-pad">
         <div className="container contact-layout">
@@ -92,7 +92,7 @@ export default function Contact() {
             {submissionState === 'success' && <p className="form-message form-message--success" role="status" aria-live="polite"><CheckCircle2 size={18} /> Thanks for reaching out. Your enquiry has been sent.</p>}
             {submissionState === 'error' && <p className="form-message form-message--error" role="alert">{errorMessage}</p>}
             <button className="button button--primary form-submit" type="submit" disabled={submissionState === 'loading'} aria-busy={submissionState === 'loading'} aria-live="polite">
-              {submissionState === 'loading' ? <><LoaderCircle size={17} className="form-spinner" /> Sending your enquiry…</> : <>Send your enquiry <ArrowUpRight size={17} /></>}
+              {submissionState === 'loading' ? <><LoaderCircle size={17} className="form-spinner" /> Sending your enquiry…</> : <>Send your enquiry</>}
             </button>
           </motion.form>
         </div>
