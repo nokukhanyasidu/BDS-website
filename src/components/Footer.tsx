@@ -16,7 +16,7 @@ export default function Footer() {
         </div>
         <div className="footer-column">
           <span className="footer-label">SAY HELLO</span>
-          <a href="mailto:hello@berghdigitalsolutions.co.za">hello@berghdigitalsolutions.co.za <ArrowUpRight size={14} /></a>
+          <a href="mailto:hello@berghsolutions.co.za">hello@berghsolutions.co.za <ArrowUpRight size={14} /></a>
           <span className="footer-location">South Africa · Working everywhere</span>
         </div>
       </div>

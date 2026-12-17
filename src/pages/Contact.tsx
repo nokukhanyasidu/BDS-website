@@ -20,7 +20,7 @@ export default function Contact() {
 
     const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY?.trim()
     if (!accessKey) {
-      setErrorMessage('The enquiry form is not configured yet. Please email hello@berghdigitalsolutions.co.za directly.')
+      setErrorMessage('The enquiry form is not configured yet. Please email hello@berghsolutions.co.za directly.')
       setSubmissionState('error')
       return
     }
@@ -71,7 +71,7 @@ export default function Contact() {
             <h2 className="type-section-heading">Good things begin with <span>hello.</span></h2>
             <p className="type-body">Share a little about what you have in mind. We’ll get back to you to talk through the next step.</p>
             <div className="contact-details">
-              <a href="mailto:hello@berghdigitalsolutions.co.za"><span><Mail size={18} /></span><div><small>EMAIL</small>hello@berghdigitalsolutions.co.za</div><ArrowUpRight size={16} /></a>
+              <a href="mailto:hello@berghsolutions.co.za"><span><Mail size={18} /></span><div><small>EMAIL</small>hello@berghsolutions.co.za</div><ArrowUpRight size={16} /></a>
               <div><span><MapPin size={18} /></span><div><small>BASED IN</small>South Africa · Working everywhere</div></div>
             </div>
             <p className="contact-aside-note">No pressure. No jargon. Just a thoughtful first conversation.</p>
