@@ -17,6 +17,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: github-pages
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -34,7 +35,12 @@ jobs:
       - name: Test
         run: npm run test --if-present
       - name: Build
-        run: npm run build
+        run: |
+          if [ -z "$VITE_WEB3FORMS_ACCESS_KEY" ]; then
+            echo "::error::Set VITE_WEB3FORMS_ACCESS_KEY in repository or github-pages environment variables or secrets."
+            exit 1
+          fi
+          npm run build
         env:
           VITE_WEB3FORMS_ACCESS_KEY: ${{ vars.VITE_WEB3FORMS_ACCESS_KEY || secrets.VITE_WEB3FORMS_ACCESS_KEY }}
       - name: Configure Pages
